@@ -1,3 +1,5 @@
+> Maintained in [chirag127/altcha-auto-bypass-userscript](https://github.com/chirag127/altcha-auto-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/altcha-auto-bypass-userscript/main/altcha-auto-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # altcha-auto-bypass
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)
