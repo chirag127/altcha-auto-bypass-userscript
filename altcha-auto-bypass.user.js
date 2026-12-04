@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         ALTCHA Proof-of-Work Auto-Bypass
-// @namespace    https://github.com/chirag127/altcha-auto-bypass-userscript
+// @namespace    https://github.com/chirag127/userscripts
 // @version      1.0.0
 // @description  Clicks the ALTCHA checkbox inside its shadow root and calls widget.verify() so the local proof-of-work runs without you. ScriptCat switch, on by default, no solver API.
 // @author       chirag127
